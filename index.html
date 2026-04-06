@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自身を知ることが成功の最短距離。データで己をハックする遺伝子検査システム</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #1e293b;
+            background-color: #f8fafc;
+            overflow-x: hidden;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #0f766e 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gradient-soft {
+            background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .a8-banner-wrapper {
+            width: 300px;
+            height: 250px;
+            margin: 0 auto;
+            position: relative;
+            display: block;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .a8-banner-wrapper-sm {
+            width: 125px;
+            height: 125px;
+            margin: 0 auto;
+            position: relative;
+            display: block;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .a8-banner-wrapper:hover, .a8-banner-wrapper-sm:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .a8-banner-wrapper img, .a8-banner-wrapper-sm img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .custom-shadow {
+            box-shadow: 0 20px 40px -15px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-md shadow-sm fixed w-full top-0 z-50 border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="bg-gray-200 text-gray-500 text-[10px] font-bold px-2 py-1 rounded">PR</span>
+                <div class="text-xl font-black tracking-tighter text-teal-800">Life System Design</div>
+            </div>
+            <a href="#cta-section" class="bg-teal-600 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-teal-700 transition transform hover:-translate-y-0.5 shadow-lg">検査キットを確認する</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 bg-gradient-soft relative">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-teal-50 blur-3xl opacity-70 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-50 blur-3xl opacity-70 pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12 relative z-10">
+            <div class="lg:w-1/2 text-left fade-in">
+                <span class="inline-block py-1.5 px-4 rounded-full bg-teal-100 text-teal-800 text-xs font-extrabold tracking-widest mb-6 border border-teal-200 shadow-sm">自身を知ることが成功の最短距離！</span>
+                <h1 class="text-4xl md:text-5xl lg:text-5xl font-extrabold leading-tight mb-6 tracking-tight">
+                    根性論の自己管理は終わる。<br>
+                    <span class="gradient-text block mt-2">「遺伝的傾向データ」で<br>あなただけの最適解を。</span>
+                </h1>
+                <p class="text-gray-600 mb-8 leading-relaxed text-lg font-medium">
+                    自分に合わない健康法やトレーニングを続けるのは、時間と労力の無駄です。<br>
+                    データに基づく「遺伝子検査」で本来の体質を知り、ビジネスもプライベートも圧倒的な結果を出すためのライフスタイルを設計しませんか？
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#cta-section" class="bg-gray-900 text-white px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-800 transition shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
+                        自分に最適なデータを知る <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Image -->
+            <div class="lg:w-1/2 w-full fade-in">
+                <div class="relative rounded-2xl overflow-hidden custom-shadow border-4 border-white aspect-w-16 aspect-h-12 bg-gray-100">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-teal-900/20 to-transparent mix-blend-overlay z-10"></div>
+                    <!-- アップロードいただいたオリジナル画像を配置 -->
+                    <img src="Gemini_Generated_Image_dnlpiednlpiednlp.jpg" onerror="this.src='https://images.unsplash.com/photo-1532187863486-abf9db61b15c?auto=format&fit=crop&w=1000&q=80'" alt="データと科学に基づくアプローチ" class="object-cover w-full h-full relative z-0">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-gray-900/90 to-transparent z-20">
+                        <p class="text-white font-bold text-lg">最高のアウトプットは、最高のコンディションから生まれる。</p>
+                        <p class="text-teal-300 text-sm mt-1"><i class="fas fa-check-circle mr-1"></i> 医療系マネジメントプランナー推奨</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="py-24 px-4 bg-white relative">
+        <div class="max-w-4xl mx-auto fade-in">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 tracking-tight">こんな「見えないリスク」を<br class="md:hidden">抱えていませんか？</h2>
+                <div class="w-24 h-1 bg-teal-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition hover:shadow-lg hover:-translate-y-1 duration-300">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 text-2xl mb-6 shadow-inner">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">流行りの手法が効かない</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">世間で良いと言われる筋トレやダイエット。必死にやっているのに成果が出ないのは、あなたの「筋肉タイプ」に合っていないからかもしれません。</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition hover:shadow-lg hover:-translate-y-1 duration-300">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 text-2xl mb-6 shadow-inner">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">実は栄養が足りていない</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">健康に気を使っているつもりでも、実は「日本人の約7割」が体質的に必須栄養素（葉酸など）が不足しやすいと言われています。</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition hover:shadow-lg hover:-translate-y-1 duration-300">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 text-2xl mb-6 shadow-inner">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">検査は「高すぎる」という誤解</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">自分の体質を知りたいが、数万円する従来の検査には手が出ない。価格がネックで、自分を知るチャンスを諦めてしまっている状態です。</p>
+                </div>
+            </div>
+
+            <!-- Insight -->
+            <div class="mt-16 bg-gradient-to-br from-teal-900 to-slate-900 text-white p-10 rounded-3xl relative overflow-hidden custom-shadow">
+                <div class="absolute -top-6 -right-6 text-9xl text-white/5 font-serif transform rotate-12">"</div>
+                <div class="relative z-10">
+                    <p class="text-lg md:text-xl leading-relaxed font-medium mb-6">
+                        「努力の方向性を間違えないこと。<br>
+                        それが多忙な現代人にとって最も重要なリソース管理です。気合いや勘に頼るのではなく、**自らの『遺伝的傾向データ』を起点に生活習慣やトレーニングを設計する**。それが、最短で理想の自分に近づくための合理的なシステムなのです。」
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution 1: chatGENE -->
+    <section class="py-24 px-4 bg-slate-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-teal-600 font-bold tracking-widest text-sm uppercase">Solution 01: 総合型アプローチ</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4 tracking-tight">圧倒的コスパで実現する<br class="md:hidden">「自己分析システム」</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">価格と充実のレポート内容で、これまでの遺伝子検査の常識を覆す「chatGENE（チャットジーン）」。</p>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden custom-shadow fade-in border border-slate-100 flex flex-col md:flex-row">
+                <div class="md:w-3/5 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="text-2xl font-black mb-2 text-slate-900 tracking-tight">chatGENE（チャットジーン）</h3>
+                    <p class="text-lg font-medium text-teal-600 mb-8 pb-6 border-b border-slate-100">400項目の総合型 遺伝子検査キット</p>
+                    
+                    <ul class="space-y-5 text-sm text-slate-700 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">コスパ最強の 6,800円</strong>多くの方が手軽に実施できるよう、既存商品の半額〜1/5という価格で提供。自己投資のハードルを極限まで下げました。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">充実の400検査項目</strong>がん33種、一般疾患132種の遺伝的疾患リスクや、食、運動、睡眠など235種の遺伝的傾向が網羅的にわかります。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-teal-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">自分だけのスペシャルコンテンツ</strong>ダイエットでは45,000パターンから自分だけの傾向を表示。辞書のように日常で活用できる情報が満載です。</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-2/5 bg-slate-50 flex items-center justify-center p-8 border-t md:border-t-0 md:border-l border-slate-100 relative">
+                    <div class="absolute inset-0 bg-grid-slate-100/[0.2] bg-[size:20px_20px]"></div>
+                    <div class="a8-banner-wrapper bg-white z-10">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4B1EPN+4OHPQY+5F1O+5ZMCH" rel="nofollow" target="_blank">
+                            <img border="0" width="300" height="250" alt="chatGENE" src="https://www24.a8.net/svt/bgt?aid=260406203283&wid=002&eno=01&mid=s00000025278001006000&mc=1" class="w-full h-full object-contain">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution 2: DNA EXERCISE -->
+    <section class="py-24 px-4 bg-white border-t border-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-blue-600 font-bold tracking-widest text-sm uppercase">Solution 02: スポーツ特化型アプローチ</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4 tracking-tight">トレーニングの成果を最大化する<br class="md:hidden">「DNA特化分析」</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">今の競技が本当に向いているのか？努力が報われない悩みを解決する、14年の実績を持つスポーツ特化型キット。</p>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden custom-shadow fade-in border border-slate-100 flex flex-col md:flex-row-reverse">
+                <div class="md:w-3/5 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="text-2xl font-black mb-2 text-slate-900 tracking-tight">DNA EXERCISE（ハーセリーズ）</h3>
+                    <p class="text-lg font-medium text-blue-600 mb-8 pb-6 border-b border-slate-100">エクササイズ遺伝子検査キット</p>
+                    
+                    <ul class="space-y-5 text-sm text-slate-700 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-blue-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">3種類のスポーツ遺伝子を解析</strong>筋肉タイプ（速筋派・遅筋派）、血管収縮能、エネルギー産生力から、種目選びやトレーニング方法を科学的に見直せます。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-blue-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">実績14年・完全自社解析の安心感</strong>医療機関や大手サロン、パーソナルジムへの導入実績。商品の発送から検査まで国内自社対応（CPIGI認定、ISO27001取得）で情報管理も徹底。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-blue-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">自宅で完結する簡単4ステップ</strong>キット購入後、付属の綿棒で頬の内側をこすってポストに投函するだけ。約15営業日であなただけの分析結果が届きます。</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-2/5 bg-slate-50 flex items-center justify-center p-8 border-t md:border-t-0 md:border-r border-slate-100 relative">
+                    <div class="absolute inset-0 bg-grid-slate-100/[0.2] bg-[size:20px_20px]"></div>
+                    <div class="a8-banner-wrapper bg-white z-10">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4B1FHI+2BCQ8Q+1234+HZ2R5" rel="nofollow" target="_blank">
+                            <img border="0" width="300" height="250" alt="DNA EXERCISE" src="https://www22.a8.net/svt/bgt?aid=260407206140&wid=002&eno=01&mid=s00000004936003019000&mc=1" class="w-full h-full object-contain">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution 3: 葉酸代謝遺伝子検査 -->
+    <section class="py-24 px-4 bg-rose-50 border-t border-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-rose-600 font-bold tracking-widest text-sm uppercase">Solution 03: ヘルスケア・妊活特化型アプローチ</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4 tracking-tight">「見えないリスク」をデータで可視化する<br class="md:hidden">女性と家族のための検査</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">日本人の約7割が不足しやすいと言われる重要栄養素。自分自身と、大切なパートナーの健康基盤を守るための特化型キット。</p>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden custom-shadow fade-in border border-rose-100 flex flex-col md:flex-row">
+                <div class="md:w-3/5 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="text-2xl font-black mb-2 text-slate-900 tracking-tight">葉酸代謝遺伝子検査（ハーセリーズ）</h3>
+                    <p class="text-lg font-medium text-rose-500 mb-8 pb-6 border-b border-slate-100">自分と家族の未来を守るヘルスケア</p>
+                    
+                    <ul class="space-y-5 text-sm text-slate-700 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-rose-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-rose-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">日本人の約7割が抱えるリスクを把握</strong>葉酸代謝遺伝子を検査することで、遺伝体質的に葉酸が不足しやすい体質かどうかが分かります。妊活中・妊娠中の方や、高血圧などの生活習慣リスクが気になる方に必須のデータです。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-rose-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-rose-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">食生活の明確な指針に</strong>普段の食事で葉酸が足りているか、どのくらいの量を追加で摂取する必要があるのか、データに基づいた合理的な対策が可能になります。</div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-rose-100 flex items-center justify-center mt-0.5 mr-3">
+                                <i class="fas fa-check text-rose-600 text-xs"></i>
+                            </div>
+                            <div><strong class="text-slate-900 block mb-0.5">安心の医療機関導入クオリティ</strong>DNA EXERCISEと同様、14年の実績と国内完全自社解析（CPIGI認定、ISO27001取得）。頬の内側をこすって送るだけの簡単検査です。</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-2/5 bg-rose-50/50 flex items-center justify-center p-8 border-t md:border-t-0 md:border-l border-slate-100 relative">
+                    <div class="absolute inset-0 bg-grid-slate-100/[0.2] bg-[size:20px_20px]"></div>
+                    <div class="a8-banner-wrapper-sm bg-white z-10 p-2">
+                        <!-- ハーセリーズ 葉酸代謝 A8 Banner (125x125) -->
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4B1FHI+2BY5UI+1234+NWC81" rel="nofollow" target="_blank">
+                            <img border="0" width="125" height="125" alt="葉酸代謝遺伝子検査" src="https://www26.a8.net/svt/bgt?aid=260407206141&wid=002&eno=01&mid=s00000004936004014000&mc=1" class="w-full h-full object-contain">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Caution Section (ガイドライン遵守) -->
+    <section class="py-16 px-4 bg-gray-100 border-y border-gray-200">
+        <div class="max-w-4xl mx-auto fade-in">
+            <div class="bg-white p-8 rounded-2xl border border-gray-300">
+                <h3 class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+                    <i class="fas fa-exclamation-triangle text-amber-500 mr-2"></i> ご利用前の注意事項（必ずお読みください）
+                </h3>
+                <ul class="space-y-3 text-xs md:text-sm text-gray-600 list-disc pl-5">
+                    <li>本検査は、医療行為に該当するものではなく、それを代替するものでもありません。</li>
+                    <li>既に報告されている科学研究の中で特定の集団と対象集団の比較を行った際に得られた統計値に基づいた情報を提供しています。</li>
+                    <li>現在の健康状態や病気が確定的にわかるものではありません。あくまで「遺伝的な傾向」を示すものです。</li>
+                    <li>18歳未満の方は本商品を用いた遺伝子検査を受けることができません。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta-section" class="py-24 px-4 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto text-center fade-in">
+            <h2 class="text-3xl md:text-4xl font-black mb-4 tracking-tight">データに基づく、新しい自分探しへ</h2>
+            <p class="text-slate-400 mb-12 font-medium">※自身の目的に合わせて、最適な検査キットをお選びください。</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 px-4 md:px-0">
+                
+                <!-- CTA 1 (chatGENE) -->
+                <div class="bg-slate-800 border-2 border-slate-700 p-8 rounded-3xl hover:border-teal-500 transition-all duration-300 relative group text-left flex flex-col h-full">
+                    <div class="absolute -top-4 left-6 bg-teal-600 text-white text-xs font-extrabold py-1.5 px-4 rounded-full shadow-lg">
+                        健康全般を知りたい方へ
+                    </div>
+                    <h3 class="text-2xl font-black mb-2 text-white mt-4">chatGENE</h3>
+                    <p class="text-teal-400 font-bold mb-4">400項目の総合型 / 6,800円</p>
+                    <p class="text-sm text-slate-300 mb-8 flex-grow">
+                        がんリスクから食・睡眠の傾向まで、網羅的に自分の体質を知りたい方向けのコスパ最強キット。
+                    </p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4B1EPN+4OHPQY+5F1O+5ZMCH" rel="nofollow" target="_blank" class="block w-full text-center bg-teal-600 text-white font-bold py-4 rounded-xl hover:bg-teal-500 transition shadow-lg transform group-hover:-translate-y-1 mt-auto">
+                        詳細を確認する <i class="fas fa-chevron-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- CTA 2 (DNA EXERCISE) -->
+                <div class="bg-slate-800 border-2 border-slate-700 p-8 rounded-3xl hover:border-blue-500 transition-all duration-300 relative group text-left flex flex-col h-full">
+                    <div class="absolute -top-4 left-6 bg-blue-600 text-white text-xs font-extrabold py-1.5 px-4 rounded-full shadow-lg">
+                        トレーニングの成果を出したい方へ
+                    </div>
+                    <h3 class="text-2xl font-black mb-2 text-white mt-4">DNA EXERCISE</h3>
+                    <p class="text-blue-400 font-bold mb-4">スポーツ特化型 / ハーセリーズ</p>
+                    <p class="text-sm text-slate-300 mb-8 flex-grow">
+                        筋肉タイプやエネルギー産生力を解析。自分に向いている競技や筋トレ手法を知りたい方に最適。
+                    </p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4B1FHI+2BCQ8Q+1234+HZ2R5" rel="nofollow" target="_blank" class="block w-full text-center bg-blue-600 text-white font-bold py-4 rounded-xl hover:bg-blue-500 transition shadow-lg transform group-hover:-translate-y-1 mt-auto">
+                        詳細を確認する <i class="fas fa-chevron-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- CTA 3 (葉酸代謝) -->
+                <div class="bg-slate-800 border-2 border-slate-700 p-8 rounded-3xl hover:border-rose-500 transition-all duration-300 relative group text-left flex flex-col h-full">
+                    <div class="absolute -top-4 left-6 bg-rose-500 text-white text-xs font-extrabold py-1.5 px-4 rounded-full shadow-lg">
+                        妊活・将来の健康リスクが気になる方へ
+                    </div>
+                    <h3 class="text-2xl font-black mb-2 text-white mt-4">葉酸代謝遺伝子検査</h3>
+                    <p class="text-rose-400 font-bold mb-4">女性・ヘルスケア特化型 / ハーセリーズ</p>
+                    <p class="text-sm text-slate-300 mb-8 flex-grow">
+                        日本人の約7割が不足しやすい「葉酸」の代謝能力を解析。自分やパートナーの健康基盤を守るための検査。
+                    </p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4B1FHI+2BY5UI+1234+NWC81" rel="nofollow" target="_blank" class="block w-full text-center bg-rose-500 text-white font-bold py-4 rounded-xl hover:bg-rose-400 transition shadow-lg transform group-hover:-translate-y-1 mt-auto">
+                        詳細を確認する <i class="fas fa-chevron-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-slate-500 py-10 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-xl font-black tracking-tighter text-slate-700 mb-6">Life System Design</div>
+            <p class="text-sm mb-2">&copy; 2026 Life System Design. All rights reserved.</p>
+            <p class="text-xs text-slate-600">当サイトはアフィリエイトプログラムにより商品をご紹介致しております。</p>
+        </div>
+    </footer>
+
+    <!-- A8.net Tracking Pixels -->
+    <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4B1EPN+4OHPQY+5F1O+5ZMCH" alt="" class="hidden">
+    <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1FHI+2BCQ8Q+1234+HZ2R5" alt="" class="hidden">
+    <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4B1FHI+2BY5UI+1234+NWC81" alt="" class="hidden">
+
+    <!-- Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(element => {
+                observer.observe(element);
+            });
+            
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId !== '#') {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            e.preventDefault();
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
